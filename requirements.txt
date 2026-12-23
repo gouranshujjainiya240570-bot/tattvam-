@@ -1,0 +1,2 @@
+# No third-party packages required!
+# TATTVAM runs entirely on the Python 3.8+ standard library (http.server + sqlite3).
